@@ -1,0 +1,6 @@
+{
+  "event": "cycle-noop",
+  "pr": 194,
+  "timestamp": "2026-08-15T12:40:46Z",
+  "reason": "PR #194 standing needs-human; head sha unchanged (cf26ef6), no human APPROVED review present; no action taken per #849 idempotency guard"
+}

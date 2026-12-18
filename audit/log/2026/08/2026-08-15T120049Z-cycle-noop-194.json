@@ -1,0 +1,6 @@
+{
+  "event": "cycle-noop",
+  "pr": 194,
+  "reason": "PR #194 remains at head cf26ef6 with only bot APPROVED review; no human review; standing needs-human/HUMAN_REQUIRED state per prior escalation 2026-06-29/30. No new action taken this cycle.",
+  "cycle_timestamp": "2026-08-15T12:00:49Z"
+}
