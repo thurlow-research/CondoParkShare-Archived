@@ -64,3 +64,7 @@ audit/oversight-log.jsonl
 # Local environment overrides (direnv)
 .envrc
 .hos-brownfield/
+
+# Local HOS config and GitHub App private keys (never commit)
+.config/
+*.pem
